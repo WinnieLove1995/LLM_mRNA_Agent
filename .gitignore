@@ -1,0 +1,124 @@
+# Large reference files and databases
+*.fna
+*.fna.*
+*.fa
+*.fa.*
+*.fasta
+*.fasta.*
+GCA_000001405.15_GRCh38_no_alt_analysis_set.*
+gencode.*.fa.gz
+
+# Compressed archives and large data files
+*.tar.gz
+*.zip
+data.tar.gz
+gatk-*.zip
+netMHCpan-*.tar.gz
+
+# Tool directories and installations
+gatk-*/
+hlahd.*/
+netMHCpan-*/
+ensembl-vep/
+pVACtools/
+mhcflurry/
+RSEM/
+iedb/
+.vep/
+
+# Pipeline outputs and results
+pipeline_output/
+pipeline_output*/
+Manual_run_final_Result/
+
+# Large data and result files
+*.xlsx
+mmc4.xlsx
+validation_file_*.xlsx
+filtered_netMHCpan_data_*.txt
+
+# Log files
+Log.out
+*.log
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Conda environments
+conda_config/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Large BAM/SAM files and indices
+*.bam
+*.sam
+*.bai
+*.csi
+*.cram
+*.crai
+
+# VCF files (can be large)
+*.vcf
+*.vcf.gz
+*.bcf
+
+# BED files directory (may contain large files)
+bed/
+
+# Reference directory (likely contains large reference files)
+reference/
+
+# Any files with "data" in the name that might be large
+*data*
+!codon_table.csv
+!information.csv
+
+# HLA result files
+HLA*_peptides.txt
+
+# Specific large files from your listing
+INSTALL.pl
